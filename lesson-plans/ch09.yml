@@ -1,0 +1,128 @@
+chapter: 9
+online: 3
+offline: 3
+methods:
+- 讲授法
+- 案例教学法
+- 演示法
+- 线上自主学习
+- 实验教学法
+objectives:
+  knowledge:
+  - 说明注意力机制要解决的问题，用 Query、Key、Value 解释自注意力的计算过程
+  - 描述 Transformer 的主要组成部分：多头注意力、位置编码、前馈网络、残差连接与层归一化
+  - 区分编码器、解码器、编码器-解码器三类 Transformer 模型及其代表
+  - 解释“预训练 + 微调”的思想，说出 BERT 和 GPT 的预训练任务
+  - 描述大语言模型的训练流程（预训练、指令微调、人类反馈强化学习），了解推理模型、混合专家模型等新技术
+  - 解释 LoRA 参数高效微调的原理，并能用 Transformers 和 PEFT 库完成模型的微调
+  skill:
+  - 认识国内外主流大模型产品和开源模型，了解 Hugging Face 与魔搭社区
+  quality:
+  - 客观认识大模型的能力与局限，不盲从
+  - 了解国产大模型的发展，增强科技自信
+key_points:
+- 注意力机制
+- Transformer 架构
+- 预训练与微调
+- 大语言模型
+difficulties:
+- point: 自注意力中 Q、K、V 的计算
+  solution: 用图书馆比喻引入，再用自注意力动画拖动权重，最后在实验中用 NumPy 一步步手算
+- point: LoRA 为什么能大幅减少训练参数
+  solution: 用 1024×1024 矩阵和秩 8 的数字对比，只算参数个数，不讲矩阵分解理论
+process:
+- phase: 课前（线上）
+  steps:
+  - name: 自主预习
+    minutes: 54
+    content: 阅读网页教材第 9 章 Transformer 与预训练大模型的情景导入和第一节，操作交互动画“自注意力热力图”
+    teacher: 在学习平台发布预习任务和预习问题
+    student: 阅读教材、观看课件，在讨论区提出疑问
+    intent: 带着问题进课堂
+- phase: 课中（线下面授 / 直播）
+  steps:
+  - name: 情景导入
+    minutes: 10
+    content: 情景导入：2022 年 11 月 30 日，OpenAI 发布了 ChatGPT，5 天用户突破 100 万，两个月突破 1 亿，……
+    teacher: 讲述情景，提出本章要解决的问题
+    student: 思考并回答问题，说出自己的经验
+    intent: 联系工作和生活场景，激发学习兴趣
+  - name: 讲授与演示
+    minutes: 15
+    content: 9.1 注意力机制：从序列到序列模型说起、注意力的基本思想、自注意力、Query、Key、Value等
+    teacher: 讲解要点，结合例子和“算一算”演示；用交互动画“自注意力热力图”课堂演示
+    student: 听讲、跟着计算、操作动画并回答提问
+    intent: 理解注意力和自注意力，会用 Q、K、V 解释
+  - name: 讲授
+    minutes: 10
+    content: 9.2 Transformer 架构：整体结构、位置编码、前馈网络、残差连接与层归一化、掩码等
+    teacher: 讲解要点，结合例子和“算一算”演示
+    student: 听讲、跟着计算、记录要点
+    intent: 掌握 Transformer 的组成和三大家族
+  - name: 讲授
+    minutes: 10
+    content: 9.3 预训练与微调：预训练的思想、BERT、GPT、微调与提示
+    teacher: 讲解要点，结合例子和“算一算”演示
+    student: 听讲、跟着计算、记录要点
+    intent: 理解预训练 + 微调，区分 BERT 与 GPT
+  - name: 讲授
+    minutes: 15
+    content: 9.4 大语言模型：什么是大语言模型、大模型是怎样炼成的、混合专家模型、主流大模型一览等
+    teacher: 讲解要点，结合例子和“算一算”演示
+    student: 听讲、跟着计算、记录要点
+    intent: 了解大模型训练流程、MoE、产品格局与局限
+  - name: 讲授
+    minutes: 5
+    content: 9.5 参数高效微调：全量微调的难题、LoRA 的原理、常用微调工具
+    teacher: 讲解要点，结合例子和“算一算”演示
+    student: 听讲、跟着计算、记录要点
+    intent: 理解 LoRA 原理和常用微调工具
+  - name: 讲授
+    minutes: 5
+    content: 9.6 Hugging Face 与魔搭社区：模型社区、Transformers 库的基本用法
+    teacher: 讲解要点，结合例子和“算一算”演示
+    student: 听讲、跟着计算、记录要点
+    intent: 会使用模型社区和 Transformers 库
+  - name: 拓展
+    minutes: 5
+    content: 9.7 前沿视窗：大模型的新方向
+    teacher: 讲解要点，结合例子和“算一算”演示
+    student: 听讲、跟着计算、记录要点
+    intent: 了解大模型的新方向
+  - name: 实验
+    minutes: 45
+    content: 实验 9-1 手算自注意力，并搭建小型 Transformer 分类器
+    teacher: 演示关键步骤，巡视指导，收集常见错误
+    student: 按步骤完成实验，填写记录表
+    intent: 用 NumPy 一步一步计算自注意力，理解“打分、归一化、加权求和”三个步骤；画出注意力权重热力图，理解多头注意力的形状
+  - name: 课堂练习
+    minutes: 10
+    content: 课后练习中的单选、判断题（在线作答，共 15 题，选做）
+    teacher: 组织学生在网页上作答，讲评错误率高的题
+    student: 在线作答，查看解析
+    intent: 即时检验学习效果
+  - name: 小结
+    minutes: 5
+    content: 用本章知识导图回顾要点，预告下一章
+    teacher: 带领学生梳理知识导图
+    student: 复述本章要点
+    intent: 形成知识结构
+- phase: 课后（线上）
+  steps:
+  - name: 课后巩固
+    minutes: 81
+    content: 完成本章课后练习（在线作答 15 题，简答 / 实操 7 题），提交实验报告
+    teacher: 批改作业和实验报告，在讨论区答疑
+    student: 完成练习，错题点“回看”复习对应小节
+    intent: 巩固知识，形成技能
+homework:
+- 填空题：自注意力的计算公式为 \(\text{Attention}(Q,K,V)=\)________。
+- 填空题：生成式模型使用________掩码，保证每个词只能看到它左边的词。
+- 填空题：大语言模型训练的三个阶段是：预训练、________、偏好对齐。
+- 填空题：LoRA 用两个低________矩阵的乘积来近似参数的变化量。
+- 简答题：用图书馆的比喻说明自注意力中 Q、K、V 的含义和计算过程。
+- 简答题：比较 BERT 和 GPT 在结构、预训练任务和擅长任务上的区别。
+- 简答题：什么是 LoRA？与全量微调相比，它有哪些优点？
+- 实验报告：实验 9-1、实验 9-2、实验 9-3
+assessment: 课堂练习正确率、课后作业和实验报告计入平时成绩
+reflection: ''

@@ -272,7 +272,8 @@ def plain_keep(s):
     s = re.sub(r'<sup class="cite">.*?</sup>', "", s)
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)(\{[^}]*\})?", r"\1", s)
     s = re.sub(r"\{ *[.#:a-z][^}]*\}", "", s)
-    return re.sub(r"<[^>]+>", "", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    return s.replace("&lt;", "<").replace("&gt;", ">")  # 想在页面上显示尖括号时写 &lt; &gt;
 
 
 def text_width(s):
