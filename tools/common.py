@@ -81,8 +81,16 @@ def chapter_text(ch):
     return front_matter(chapter_path(ch).read_text(encoding="utf-8"))[1]
 
 
+def _latex_lite(t):
+    """行内公式 \\( … \\) 转成简单文字：\\sqrt{d_k} → √dₖ，QK^\\top → QKᵀ。"""
+    t = re.sub(r"\\sqrt\{([^}]*)\}", r"√\1", t)
+    t = t.replace("^\\top", "ᵀ").replace("_k", "ₖ").replace("_i", "ᵢ")
+    return re.sub(r"\\[a-zA-Z]+", "", t).replace("{", "").replace("}", "")
+
+
 def plain(s):
     """去掉 Markdown 行内标记，只留文字：链接、术语链接、文献上标、属性、HTML 标签。"""
+    s = re.sub(r"\\\((.*?)\\\)", lambda m: _latex_lite(m.group(1)), s)
     s = re.sub(r'<sup class="cite">.*?</sup>', "", s)
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)(\{[^}]*\})?", r"\1", s)
     s = re.sub(r"\{ *[.#:a-z][^}]*\}", "", s)
