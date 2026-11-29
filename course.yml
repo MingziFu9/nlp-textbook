@@ -21,6 +21,10 @@ labs_per_chapter: 3                   # 每章实验数；0 表示没有实验
 lab_section: 本章实验                 # 实验部分的二级标题
 lab_word: 实验                        # 每个实验的三级标题前缀（### 实验 N-M）
 frontier_title: 前沿视窗              # 每章“前沿”小节的名称
+slides:                               # 课件的课程特色（系列统一版式见 tools/make_slides.py）
+  family: 应用                        # 课程群：基础 / 系统 / 数据 / 模型 / 应用，决定主题色
+  case: 外卖评论情感分析 · AI 训练师小王   # 封面“贯穿案例”
+  character: xiaowang                 # 故事页默认人物插画 slides/images/xiaowang.png
 certificates: []                      # 对应的职业证书；没有证书时导航里不显示“证书考点对照”页
 
 # 章节：dir 是 docs/chapters/ 下的文件夹名（两位章号开头），short 用于学习图谱等窄处
