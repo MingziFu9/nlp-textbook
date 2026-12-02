@@ -77,13 +77,13 @@ description: 学习独热编码、词袋模型、TF-IDF、余弦相似度和 Wor
 
 本章按照技术发展的顺序，依次介绍几种表示方法，你会看到它们是怎样一步步接近这些目标的。
 
-??? microvideo "思维工具微课｜“男人之于程序员，女人之于……？”　4 分 07 秒"
+??? microvideo "思维工具微课｜“男人之于程序员，女人之于……？”　2 分 11 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/y2.jpg">
       <source src="../../assets/video/y2.mp4" type="video/mp4">
     </video>
 
-    **这一集的思维工具：三问来源。** 什么时候用：拿到一个现成的模型。怎么用：什么文本？谁写的？谁不在？。局限：训练数据常常查不全。
+    **这一集的思维工具：三问来源。** 什么时候用：拿到一个现成的模型。怎么用：什么文本？谁写的？谁不在？局限：训练数据常常查不全。
 
     **看完选两件做：**
 

@@ -358,7 +358,7 @@ flowchart LR
 | **偏见与安全** | 可能输出带有偏见或有害的内容 | 对齐训练、内容审核（第 12 章） |
 | **成本** | 训练和运行需要大量算力 | 选用合适尺寸的模型；MoE、量化、蒸馏 |
 
-??? microvideo "思维工具微课｜说得头头是道，就一定是真的吗？　4 分 35 秒"
+??? microvideo "思维工具微课｜说得头头是道，就一定是真的吗？　2 分 25 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/y5.jpg">
       <source src="../../assets/video/y5.mp4" type="video/mp4">

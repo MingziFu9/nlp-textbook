@@ -111,7 +111,7 @@ description: 理解神经元、激活函数、损失函数、梯度下降与反�
 
 可以看到，循环神经网络（RNN、LSTM、GRU）是 2014–2017 年 NLP 的主角。现在大模型的主流架构已经换成了 Transformer，但学习循环网络仍然很有必要：它能帮助我们理解“序列建模”的思想和难点，理解 Transformer 为什么要那样设计；在资源受限的手机、嵌入式设备上，小型 LSTM 依然在语音唤醒、输入法联想等场景中使用；而且本章最后会看到，循环结构的思想正在新一代模型中“复活”。
 
-??? microvideo "思维工具微课｜训练了三小时的模型，到底好了多少？　4 分 07 秒"
+??? microvideo "思维工具微课｜训练了三小时的模型，到底好了多少？　2 分 19 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/y3.jpg">
       <source src="../../assets/video/y3.mp4" type="video/mp4">

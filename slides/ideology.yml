@@ -4,7 +4,7 @@
 - id: Y1
   title: “乒乓球拍卖完了”，电脑该怎么断句？
   tool: 找反例
-  duration: '4:39'
+  duration: '2:23'
   summary: “乒乓球拍卖完了”能切成两种词，用反例看懂分词方法的局限。
   chapter: 3
   section: '3.3'
@@ -14,7 +14,7 @@
 - id: Y2
   title: “男人之于程序员，女人之于……？”
   tool: 三问来源
-  duration: '4:07'
+  duration: '2:11'
   summary: 词向量学出了“女人对应家庭主妇”的偏见，追问它是从哪些文本学来的。
   chapter: 5
   section: '5.1'
@@ -24,7 +24,7 @@
 - id: Y3
   title: 训练了三小时的模型，到底好了多少？
   tool: 基线对照
-  duration: '4:07'
+  duration: '2:19'
   summary: 训练三小时得到 89%，可它比老办法高了多少？报结果要带基线。
   chapter: 8
   section: '8.1'
@@ -34,7 +34,7 @@
 - id: Y4
   title: 从群聊里抽出一张通讯录，可以吗？
   tool: 授权与知情
-  duration: '4:49'
+  duration: '2:23'
   summary: 从业主群里自动抽出通讯录交给装修公司，技术能做不等于可以做。
   chapter: 7
   section: '7.1'
@@ -44,8 +44,8 @@
 - id: Y5
   title: 说得头头是道，就一定是真的吗？
   tool: AI 起草、我来验证
-  duration: '4:35'
-  summary: 机器人给出的六个判例全是编的，说得头头是道也要核实。
+  duration: '2:25'
+  summary: 航空公司客服机器人编出一条退款政策，公司被判赔钱：说得头头是道也要核实。
   chapter: 9
   section: '9.4'
   section_title: 大语言模型
@@ -54,7 +54,7 @@
 - id: Y6
   title: 机器人答得有板有眼，它翻的是哪一年的手册？
   tool: 三问来源
-  duration: '4:10'
+  duration: '2:08'
   summary: 机器人引用了三年前已取消的收费规定，答案要追问出自哪一版资料。
   chapter: 11
   section: '11.4'
